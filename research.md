@@ -97,10 +97,11 @@ Coverage: [Faculti](https://doi.org/10.64240/045cb98b45) <br>
 
 [**Patent Quality Policy Brief**](img/pat_qual_pol_brief_matcham.pdf), with Ani Harutyunyan <br>
 [**Patent Quality Fact Sheet**](img/pat_qual_fact_sheet_matcham.pdf), with Ani Harutyunyan
-
 [**Patent Quality in the United States: Findings and Suggestions for Policymakers**](https://sunwater.org/wp-content/uploads/2024/09/SWI-Policy-Report-Patent-9-23-2024.pdf), with Matthew Chervenak, Ani Harutyunyan, Mark Schankerman, and Nishant Shrestha <br>
 
-Coverage: [IP Watchdog](https://ipwatchdog.com/2024/10/02/patent-quality-report-finds-improper-patent-abandonment-greater-issue-improper-grants/id=181705/#)   [Law360](https://www.law360.com/ip/articles/1882769/nonprofit-finds-bad-patent-epidemic-is-just-a-myth)   [MarketWatch](https://www.marketwatch.com/press-release/council-for-innovation-promotion-celebrates-groundbreaking-sunwater-institute-study-combatting-harmful-patent-disinformation-b8ca0dbf) [ClaimWise](https://www.linkedin.com/pulse/sunwater-institute-urges-critical-reforms-us-patent-system-l3j3e/?trackingId=wQh9%2FFbXwq7OifrCqnrOIQ%3D%3D) [TheWellNews](https://www.thewellnews.com/opinions/a-reality-check-for-patent-quality-critics/) <br> 
+Coverage: [IP Watchdog, 2024](https://ipwatchdog.com/2024/10/02/patent-quality-report-finds-improper-patent-abandonment-greater-issue-improper-grants/id=181705/#)   [Law360](https://www.law360.com/ip/articles/1882769/nonprofit-finds-bad-patent-epidemic-is-just-a-myth)   [MarketWatch](https://www.marketwatch.com/press-release/council-for-innovation-promotion-celebrates-groundbreaking-sunwater-institute-study-combatting-harmful-patent-disinformation-b8ca0dbf) [ClaimWise](https://www.linkedin.com/pulse/sunwater-institute-urges-critical-reforms-us-patent-system-l3j3e/?trackingId=wQh9%2FFbXwq7OifrCqnrOIQ%3D%3D) [TheWellNews](https://www.thewellnews.com/opinions/a-reality-check-for-patent-quality-critics/) [IP Watchdog, 2025](https://ipwatchdog.com/2025/05/27/patent-blame-game-defective/) [C4IP](https://c4ip.org/wp-content/uploads/2026/03/C4IP-Letter-to-HJC-RE-Hearing-on-USPTO.pdf) <br> 
+
+
 
 Council For Innovation Promotion (C4IP) Panel Discussion (2nd October 2024):
 <div style="text-align: center;">
